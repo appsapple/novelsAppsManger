@@ -1,17 +1,17 @@
 {
-  "setting_data": [ 
-           {"force_update": "yes",
-            "update_url": "https://apps.apple.com/eg/app/%D8%AD%D9%83%D8%A7%D9%88%D9%8A-%D8%B1%D9%88%D8%A7%D9%8A%D8%A7%D8%AA-%D9%88%D9%82%D8%B5%D8%B5-%D8%A8%D8%AF%D9%88%D9%86-%D9%86%D8%AA/id6608962101",
-            "title_main":"!!تنبيه",
-            "title":"نعتذر عن وجود بعض الاخطاء في التطبيق ",
-            "text":"نحن نعمل علي اصلاح بعض الاخطاء البرمجية الان من اجلكم لتقديم تجربة ممتاز اليك يرجي التحديث الي هذا التطبيق موقتا سوف تجد جميع الروايات التي كنت تقراءه هنا شكرا لتفهمكم",
-            "btn_name":"<<الانتقال الي التطبيق الان>>",
-            "can_close":"no",
-            "unityGameId_ios":"5675663",
-            "unityGameId_android":"4638069",
-            "ApplovinKey":"n9f4l69ptTlo_MonLqMntNCWmyN97SrZe1lXvEnW05gkvNZfCaLT_KxvT81Mh1z9C1VpLOT3dEhx5OpDNXXL4o",
-            "force_update_ios":"yes"
-
-           }
-   ]
+  "setting_data": [
+    {
+      "force_update": "yes",
+      "update_url": "https://apps.apple.com/eg/app/%D8%AD%D9%83%D8%A7%D9%88%D9%8A-%D8%B1%D9%88%D8%A7%D9%8A%D8%A7%D8%AA-%D9%88%D9%82%D8%B5%D8%B5-%D8%A8%D8%AF%D9%88%D9%86-%D9%86%D8%AA/id6608962101",
+      "title_main": "✨ تجربة جديدة كلياً",
+      "title": "انتقل إلى تطبيقنا الجديد والمحدث بالكامل!",
+      "text": "أطلقنا نسخة جديدة ومطورة بتجربة أروع ومزايا كثيرة: مجتمع للقراء، شات وتواصل مباشر، ومكتبة أوسع فيها كل كتبك ورواياتك المفضلة وأكثر! انتقل الآن واستمتع بكل الجديد.",
+      "btn_name": "<< الانتقال إلى التطبيق الجديد الآن >>",
+      "can_close": "no",
+      "unityGameId_ios": "5675663",
+      "unityGameId_android": "4638069",
+      "ApplovinKey": "n9f4l69ptTlo_MonLqMntNCWmyN97SrZe1lXvEnW05gkvNZfCaLT_KxvT81Mh1z9C1VpLOT3dEhx5OpDNXXL4o",
+      "force_update_ios": "yes"
+    }
+  ]
 }
