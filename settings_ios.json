@@ -1,16 +1,16 @@
 {
-  "setting_data": [ 
-           {"force_update": "no",
-            "update_url": "https://mg-app.github.io/tv/test.json",
-            "title":"إصدار جديد",
-            "text":"لقد قمنا بإضافة مميزات جديده يرجي تحديث التطبيق الآن للاستمتاع بها",
-             "btn_name":"تحديث"
-            "can_close":"yes",
-            "unityGameId_ios":"5321614",
-            "unityGameId_android":"4638069",
-            "ApplovinKey":"n9f4l69ptTlo_MonLqMntNCWmyN97SrZe1lXvEnW05gkvNZfCaLT_KxvT81Mh1z9C1VpLOT3dEhx5OpDNXXL4o",
-            "force_update_ios":"no"
-
-           }
-   ]
+  "setting_data": [
+    {
+      "force_update": "no",
+      "update_url": "https://apps.apple.com/app/id6503088840",
+      "title": "إصدار جديد",
+      "text": "يتوفر تحديث جديد للتطبيق على App Store.",
+      "btn_name": "تحديث",
+      "can_close": "yes",
+      "unityGameId_ios": "5321614",
+      "unityGameId_android": "4638069",
+      "ApplovinKey": "n9f4l69ptTlo_MonLqMntNCWmyN97SrZe1lXvEnW05gkvNZfCaLT_KxvT81Mh1z9C1VpLOT3dEhx5OpDNXXL4o",
+      "force_update_ios": "no"
+    }
+  ]
 }
